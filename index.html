@@ -7,20 +7,25 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kaushan+Script&family=Michroma&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mountains+of+Christmas:wght@400;700&family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="restablet.css">
+    <link rel="stylesheet" href="resmobile.css">
     <title>Đôi khi ta khóc chỉ vì</title>
 </head>
 <body>
+    <img src="img/BG.svg" class="background PC" />
+    <img src="img/BG-tablet.svg" class="background Tablet" />
+    <img src="img/BG-mobile.svg" class="background Mobile" />
     <Header>
         <div class="inner-head container">
             <div class="logo">LEARNMO</div>
             <div class="nav-box">
                 <div class="nav fMi">Courses</div>
-                <div class="nav fMi">Blog</div>
+                <div class="nav fMi hiddenta">Blog</div>
                 <div class="nav fMi">About</div>
-                <div class="nav fMi">Register</div>
+                <div class="nav fMi hiddenta">Contact</div>
                 <button class="fMi btn">Register</button>
-                <img src="img/Menu.svg" alt="hamburger">
             </div>
+            <img src="img/Menu.svg" alt="hamburger">
         </div>
     </Header>
     <section class="sec1">
@@ -36,27 +41,27 @@
             <div class="title fMi">Why LearnMo?</div>
             <div class="sec2-card">
                 <div class="card">
-                    <img src="img/feature icon.svg" alt="icon">
+                    <img src="img/feature icon.svg" alt="icon" class="icon">
                     <div class="titlesec2 fMi">Learn at Your Own Pace</div>
                     <div class="text fMon">Flexible collection of courses that fit into your busy life.</div>
                 </div>
                 <div class="card">
-                    <img src="img/feature icon (1).svg" alt="icon">
+                    <img src="img/feature icon (1).svg" alt="icon" class="icon">
                     <div class="titlesec2 fMi">Taught by Industry Pros</div>
                     <div class="text fMon">Gain practical, hands-on skills from pros with real-world experience.</div>
                 </div>
                 <div class="card">
-                    <img src="img/feature icon (2).svg" alt="icon">
+                    <img src="img/feature icon (2).svg" alt="icon" class="icon">
                     <div class="titlesec2 fMi">Designed for Every Learner</div>
                     <div class="text fMon">Beginner to pro, Don't be worry - we've got you covered.</div>
                 </div>
                 <div class="card">
-                    <img src="img/feature icon (3).svg" alt="icon">
+                    <img src="img/feature icon (3).svg" alt="icon" class="icon">
                     <div class="titlesec2 fMi">Accelerate Your Career Growth</div>
                     <div class="text fMon">Certifications that employers love, skills you can use now.</div>
                 </div>
                 <div class="card">
-                    <img src="img/feature icon (4).svg " alt="icon">
+                    <img src="img/feature icon (4).svg " alt="icon" class="icon">
                     <div class="titlesec2 fMi">Endless Variety Of Choices</div>
                     <div class="text fMon">From coding to photography, we teach what you need.</div>
                 </div>
@@ -83,7 +88,7 @@
                     </div>
                     <button class="btn fMi">Enroll Now</button>
                 </div>
-                <div class="card">
+                <div class="cardta">
                     <div class="inner-card">
                         <img src="img/icon (1).svg" alt="" class="icon">
                         <div class="titlesec3 fMi">Mindfulness & Productivity</div>
@@ -92,7 +97,7 @@
                     </div>
                     <button class="btn fMi">Enroll Now</button>
                 </div>
-                <div class="card">
+                <div class="cardta">
                     <div class="inner-card">
                         <img src="img/icon (2).svg" alt="" class="icon">
                         <div class="titlesec3 fMi">Master Website Development</div>
@@ -109,15 +114,15 @@
             <div class="title fMi">Start Learning in 3 Easy Steps</div>
             <div class="sec4-card">
                 <div class="card">
-                    <img src="img/Vector.svg" alt="">
+                    <img src="img/Vector.svg" alt="" class="icon">
                     <div class="text fMon">Explore Our Wide Selection of Courses</div>
                 </div>
                 <div class="card">
-                    <img src="img/Vector (1).svg" alt="">
+                    <img src="img/Vector (1).svg" alt="" class="icon">
                     <div class="text fMon">Effortlessly Enroll in the Course of Your Choice</div>
                 </div>
                 <div class="card">
-                    <img src="img/Vector (2).svg" alt="">
+                    <img src="img/Vector (2).svg" alt="" class="icon">
                     <div class="text fMon">Master new skills — on your schedule, your way</div>
                 </div>
             </div>
@@ -154,7 +159,7 @@
                         <img src="img/Vector (3).svg" alt="" class="back">
                     </div>
                 </div>
-                <div class="card">
+                <div class="cardta">
                     <div class="inner-card1">
                         <img src="img/icon (4).svg" alt="" class="icon">
                         <div class="titlesec5 fMi">Mohamed A.</div>
@@ -168,7 +173,7 @@
                         <img src="img/Vector (3).svg" alt="" class="back">
                     </div>
                 </div>
-                <div class="card">
+                <div class="cardta">
                     <div class="inner-card1">
                         <img src="img/icon (4).svg" alt="" class="icon">
                         <div class="titlesec5 fMi">Anas G.</div>
@@ -199,19 +204,19 @@
         <div class="inner-foot container">
             <div class="logo">LEARNMO</div>
             <div class="card1">
-                <div class="text fMi">ABOUT US</div>
-                <div class="text fMi">PARTNERSHIPS</div>
-                <div class="text fMi">BECOME AN INSTRUCTOR</div>
-                <div class="text fMi">SUPPORT</div>
+                <div class="text fMi">About Us</div>
+                <div class="text fMi">Partnerships</div>
+                <div class="text fMi">Become an Instructor</div>
+                <div class="text fMi">Support</div>
                 <div class="text fMi">FAQ</div>
             </div>
             <div class="card2">
-                <div class="text fMi">SUPPORT@LEARNMO.COM</div>
-                <div class="text fMi">📍 123 LEARNING LANE, KNOWLEDGE CITY, 56789</div>
+                <div class="text fMi">support@learnmo.com</div>
+                <div class="text fMi">📍 123 Learning Lane, Knowledge City, 56789</div>
             </div>
             <div class="card3">
-                <div class="text fMi">© 2024 LEARNMO.</div>
-                <div class="text fMi">All RIGHTS RESRVED.</div>
+                <div class="text fMi">© 2024 LearnMo.</div>
+                <div class="text fMi">All rights reserved.</div>
             </div>
         </div>
     </footer>

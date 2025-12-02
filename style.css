@@ -11,6 +11,26 @@ body {
     gap: 50px;
 }
 
+.background {
+    height: 4083px;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.background.Mobile {
+    height: 3000px;
+}
+
+.Tablet {
+    display: none;
+}
+
+.Mobile {
+    display: none;
+}
+
 .container {
     max-width: 1200px;
     width: 90%;
@@ -66,9 +86,9 @@ header {
                 height: 46px;
                 font-size: 18px;
             }
-            img {
-                display: none;
-            }
+        }
+        img {
+            display: none;
         }
     }
 }
@@ -128,6 +148,10 @@ header {
                 gap: 20px;
                 align-items: center;
                 width: calc((100% - 60px)/3);
+                .icon {
+                    width: 100px;
+                    height: 100px;
+                }
                 .titlesec2 {
                     color: #ffffff;
                     font-size: 28px;
@@ -162,8 +186,41 @@ header {
             gap: 30px;
             align-items: center;
             justify-content: center;
-            flex-wrap: wrap;
             .card {
+                width: calc((100% - 60px)/3);
+                height: 470px;
+                border-radius: 20px;
+                padding: 50px 30px 30px;
+                background-color: #FFFFFF0D;
+                border: 1px solid #FFFFFF;
+                display: flex;
+                flex-direction: column;
+                align-items: end;
+                justify-content: space-between;
+                .inner-card {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 10px;
+                    .icon {
+                        width: 90px;
+                        height: 90px;
+                    }
+                    .titlesec3 {
+                        color: #ffffff;
+                        font-size: 22px;
+                    }
+                    .text {
+                        color: #9F9F9F;
+                        font-size: 18px;
+                    }
+                }
+                button {
+                    width: 180px;
+                    height: 46px;
+                    font-size: 18px;
+                }
+            }
+            .cardta {
                 width: calc((100% - 60px)/3);
                 height: 470px;
                 border-radius: 20px;
@@ -257,6 +314,10 @@ header {
             align-items: center;
             justify-content: center;
             flex-wrap: wrap;
+            .icon {
+                width: 100px;
+                height: 100px;
+            }
             .card {
                 display: flex;
                 flex-direction: column;
@@ -292,8 +353,51 @@ header {
             gap: 30px;
             align-items: center;
             justify-content: center;
-            flex-wrap: wrap;
             .card {
+                width: calc((100% - 60px)/3);
+                height: 494.635498046875px;
+                border-radius: 20px;
+                padding: 61px 30px;
+                background-color: #FFFFFF0D;
+                border: 1px solid #FFFFFF;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: space-between;
+                .inner-card1 {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    gap: 5px;
+                    .icon {
+                        width: 90px;
+                        height: 93.24246978759766px;
+                    }
+                    .titlesec5 {
+                        color: #ffffff;
+                        font-size: 22px;
+                    }
+                    .content {
+                        color: #FFFFFF;
+                        font-size: 18px;
+                    }
+                }
+                .inner-card2 {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    gap: 5px;
+                    .text {
+                        color: #9F9F9F;
+                        font-size: 18px;
+                        text-align: center;
+                    }
+                    .back {
+                        transform: scaleX(-1);
+                    }
+                }
+            }
+            .cardta {
                 width: calc((100% - 60px)/3);
                 height: 494.635498046875px;
                 border-radius: 20px;
@@ -407,6 +511,7 @@ header {
             .text {
                 color: #9F9F9F;
                 font-size: 24px;
+                text-align: center;
             }
         }
         .btn1 {
